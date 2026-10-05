@@ -531,7 +531,7 @@ export function ContactPage() {
                           id="contact-phone"
                           type="tel"
                           required
-                          placeholder="e.g. +91 98765 43210"
+                          placeholder="e.g. +91 70738 75529"
                           value={form.phone}
                           onChange={(e) =>
                             setForm((f) => ({ ...f, phone: e.target.value }))
@@ -554,7 +554,7 @@ export function ContactPage() {
                         <input
                           id="contact-email"
                           type="email"
-                          placeholder="e.g. procurement@company.com"
+                          placeholder="e.g. sales@nagrajmetal.com"
                           value={form.email}
                           onChange={(e) =>
                             setForm((f) => ({ ...f, email: e.target.value }))
